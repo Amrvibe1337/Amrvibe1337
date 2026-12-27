@@ -1,8 +1,8 @@
-<h1 align="center">Привет, я Амир 👋</h1>
+<h1 align="center">Amir Litfullin</h1>
 
 <p align="center">
-  Студент 3 курса «Программная инженерия» (МГТУ «Станкин»)<br>
-  Изучаю <b>Python backend</b> и <b>DevOps</b>. Ищу стажировку / junior-позицию.
+  Python Backend / DevOps · стажёр, junior<br>
+  МГТУ «Станкин», Программная инженерия · Москва
 </p>
 
 <p align="center">
@@ -43,8 +43,8 @@
 ## 📊 Статистика
 
 <p align="center">
-  <a href="https://github.com/Amrvibe1337"><img src="https://streak-stats.demolab.com/?user=Amrvibe1337&theme=calm" alt="GitHub Streak" width="49%"></a>
-  <a href="https://github.com/Amrvibe1337"><img src="https://github-stats-extended.vercel.app/api?username=Amrvibe1337&rank_icon=github&show_icons=true&include_all_commits=true&theme=calm" alt="GitHub Stats" width="46%"></a>
+  <a href="https://github.com/Amrvibe1337"><img src="https://streak-stats.demolab.com/?user=Amrvibe1337&theme=calm" alt="GitHub Streak" width="50%"></a>
+  <a href="https://github.com/Amrvibe1337"><img src="https://github-stats-extended.vercel.app/api?username=Amrvibe1337&rank_icon=github&show_icons=true&include_all_commits=true&theme=calm" alt="GitHub Stats" width="47%"></a>
 </p>
 
 <p align="center">
@@ -55,4 +55,6 @@
   <a href="https://leetcode.com/u/AmirLitf/"><img src="https://leetcard.jacoblin.cool/AmirLitf?theme=dark&font=Tomorrow" alt="LeetCode Stats" width="49%"></a>
 </p>
 
-
+<p align="center">
+  <a href="https://github.com/Amrvibe1337"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Amrvibe1337&theme=github-compact" alt="GitHub Activity Graph"></a>
+</p>
