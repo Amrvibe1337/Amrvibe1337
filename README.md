@@ -18,11 +18,11 @@
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/AmirLitf?theme=dark&font=Tomorrow)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=Amrvibe1337%2Ffastapi_ecommerce&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=fastapi_ecommerce&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=Amrvibe1337%2FFoodDiary_backend&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=FoodDiary_backend&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=Amrvibe1337%2Fautomobile_site_motora&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=automobile_site_motora&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
 
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Amrvibe1337&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=calm)](https://github-stats-extended.vercel.app/api?username=anuraghazra&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=calm)
