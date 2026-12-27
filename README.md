@@ -1,32 +1,58 @@
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<h1 align="center">Привет, я Амир 👋</h1>
 
-<div class="header">
-    <h1>My GitHub Profile</h1>
-    <p> Ya krutoy specialist !</p>
-</div>
+<p align="center">
+  Студент 3 курса «Программная инженерия» (МГТУ «Станкин»)<br>
+  Изучаю <b>Python backend</b> и <b>DevOps</b>. Ищу стажировку / junior-позицию.
+</p>
 
-</body>
-</html>
+<p align="center">
+  <a href="https://t.me/AmirLitf"><img src="https://img.shields.io/badge/Telegram-@AmirLitf-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="mailto:14amir06@gmail.com"><img src="https://img.shields.io/badge/Email-14amir06@gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/amir-litfullin-205237456/"><img src="https://img.shields.io/badge/LinkedIn-Amir_Litfullin-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-[![codewars](https://www.codewars.com/users/Amrvibe1337/badges/large)](https://www.codewars.com/users/Amrvibe1337)   
+## 🛠 Технологии
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/AmirLitf?theme=dark&font=Tomorrow)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white" alt="Nginx">
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=fastapi_ecommerce&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+## 📂 Проекты
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=FoodDiary_backend&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+<p align="center">
+  <a href="https://github.com/Amrvibe1337/fastapi_ecommerce"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=fastapi_ecommerce&show_owner=true&theme=calm" alt="fastapi_ecommerce"></a>
+  <a href="https://github.com/Amrvibe1337/FoodDiary_backend"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=FoodDiary_backend&show_owner=true&theme=calm" alt="FoodDiary_backend"></a>
+  <a href="https://github.com/Amrvibe1337/automobile_site_motora"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=automobile_site_motora&show_owner=true&theme=calm" alt="automobile_site_motora"></a>
+</p>
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Amrvibe1337&repo=automobile_site_motora&show_owner=true&disable_animations=false&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+- **fastapi_ecommerce**: async REST API интернет-магазина (FastAPI, PostgreSQL, JWT, Alembic, Docker Compose, Nginx)
+- **FoodDiary_backend**: API дневника питания (FastAPI, PostgreSQL, JWT, Alembic, Docker Compose)
+- **automobile_site_motora**: сайт автосалона (Node.js, Express, MongoDB)
+
+## 📊 Статистика
+
+<p align="center">
+  <a href="https://github.com/Amrvibe1337"><img src="https://streak-stats.demolab.com/?user=Amrvibe1337&theme=calm" alt="GitHub Streak" width="49%"></a>
+  <a href="https://github.com/Amrvibe1337"><img src="https://github-stats-extended.vercel.app/api?username=Amrvibe1337&rank_icon=github&show_icons=true&include_all_commits=true&theme=calm" alt="GitHub Stats" width="46%"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.codewars.com/users/Amrvibe1337"><img src="https://www.codewars.com/users/Amrvibe1337/badges/large" alt="Codewars"></a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/AmirLitf/"><img src="https://leetcard.jacoblin.cool/AmirLitf?theme=dark&font=Tomorrow" alt="LeetCode Stats" width="49%"></a>
+</p>
 
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Amrvibe1337&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=calm)](https://github-stats-extended.vercel.app/api?username=anuraghazra&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=calm)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Amrvibe1337&theme=calm)](https://git.io/streak-stats)
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Amrvibe1337&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
